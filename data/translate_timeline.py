@@ -41,7 +41,7 @@ OUTPUT_FILE = os.path.join(
     os.path.dirname(__file__), "en", "timeline.csv"
 )
 BATCH_SIZE = 10
-MODEL = "claude-sonnet-4-5-20250929"
+MODEL = "claude-sonnet-4-6"
 
 SYSTEM_PROMPT = (
     "You are a professional translator specialising in "
